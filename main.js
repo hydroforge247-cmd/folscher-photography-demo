@@ -98,8 +98,7 @@ const liquidReady = new Promise(ok => {
 const filmReady = new Promise(ok => window.__filmOk = ok);
 const jobs = [document.fonts.ready, heroLoad, liquidReady, filmReady];
 let done = 0, shown = 0; jobs.forEach(j => j.then(() => done++));
-const t0 = performance.now(), main = $('main');
-if (!reduce) main.classList.add('tilt');
+const t0 = performance.now();
 (async function load() {
   sizeShutter();
   while (true) {
@@ -110,10 +109,8 @@ if (!reduce) main.classList.add('tilt');
   }
   aperture(0); sh.style.display = 'block'; $('#loader').remove(); // blades closed under the loader, so nothing flashes
   await raf(); await raf();
-  main.classList.add('untilt'); main.classList.remove('tilt');
   print.classList.add('dev');
   await shutter(0, 1, reduce ? 10 : 1000);
-  main.classList.remove('untilt');
 })();
 
 /* ---------- nav: close the aperture, jump while closed, open ---------- */
