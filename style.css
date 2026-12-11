@@ -40,6 +40,7 @@ html.safe.nogl .paper{background:#1d0d0a}
 
 /* strip + header */
 .preview-strip{position:relative;z-index:31;background:#0b0907;color:#d9cbb8;font:500 11px/28px var(--mono);letter-spacing:.14em;text-transform:uppercase;text-align:center;height:28px}
+@media (max-width:379px){.preview-strip{font-size:10px;letter-spacing:.06em}}
 .top{position:sticky;top:0;z-index:30;height:60px;display:flex;align-items:center;gap:10px;padding:0 10px 0 var(--pad);background:rgba(17,13,11,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(242,235,223,.08)}
 .brand{margin-right:auto;display:flex;align-items:center;min-height:44px}
 .brand img{height:30px;width:auto;filter:invert(1) sepia(.25) brightness(.97)}
